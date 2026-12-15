@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Mail, MapPin, Send, CheckCircle2, Copy, Check, Linkedin, Github, Twitter, ExternalLink, Sparkles } from 'lucide-react';
+import { Mail, MapPin, Phone, Send, CheckCircle2, Copy, Check, Linkedin, Github, Twitter, ExternalLink, Sparkles } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
 export const Contact: React.FC = () => {
@@ -38,20 +38,20 @@ export const Contact: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="py-24 sm:py-32 px-6 sm:px-8 relative bg-[#FAF9F6] border-t border-black/10">
+    <section id="contact" className="py-24 sm:py-32 px-6 sm:px-8 relative bg-[#FBFAFF] border-t border-black/10">
       {/* Background ambient lighting */}
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#B8A38E]/10 rounded-full blur-[160px] pointer-events-none" />
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#A78BFA]/10 rounded-full blur-[160px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
-          <div className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.25em] font-semibold text-[#8C7851] mb-3">
-            <span className="w-6 h-[1px] bg-[#8C7851]"></span>
+          <div className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.25em] font-semibold text-[#6D5AE6] mb-3">
+            <span className="w-6 h-[1px] bg-[#6D5AE6]"></span>
             <span>Initiate Dialogue</span>
-            <span className="w-6 h-[1px] bg-[#8C7851]"></span>
+            <span className="w-6 h-[1px] bg-[#6D5AE6]"></span>
           </div>
           <h2 className="text-4xl sm:text-5xl md:text-6xl font-serif font-normal tracking-tight text-[#1A1A1A] mb-4 leading-tight">
-            LET'S CREATE <span className="italic text-[#8C7851]">SOMETHING MEANINGFUL</span>
+            LET'S CREATE <span className="italic text-[#6D5AE6]">SOMETHING MEANINGFUL</span>
           </h2>
           <p className="text-stone-600 text-sm sm:text-base max-w-xl mx-auto font-sans leading-relaxed">
             Whether you are looking for an ambitious student intern, a collaborator for research and development, or wish to exchange creative ideas — my inbox is always open.
@@ -64,21 +64,21 @@ export const Contact: React.FC = () => {
           <div className="lg:col-span-5 flex flex-col gap-6">
             {/* Primary Email Card with Quick Copy */}
             <div className="bg-white/90 p-6 sm:p-8 rounded-2xl border border-black/10 relative overflow-hidden shadow-xs">
-              <div className="w-12 h-12 rounded-xl bg-[#EEECE7] border border-black/5 flex items-center justify-center text-[#8C7851] mb-4">
+              <div className="w-12 h-12 rounded-xl bg-[#F2EFFF] border border-black/5 flex items-center justify-center text-[#6D5AE6] mb-4">
                 <Mail className="w-6 h-6" />
               </div>
               <span className="text-[10px] uppercase tracking-wider text-stone-500 font-semibold block mb-1">Direct Email</span>
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
                 <a
                   href={`mailto:${PERSONAL_INFO.email}`}
-                  className="text-base sm:text-lg font-serif text-[#1A1A1A] hover:text-[#8C7851] transition-colors break-all"
+                  className="text-base sm:text-lg font-serif text-[#1A1A1A] hover:text-[#6D5AE6] transition-colors break-all"
                 >
                   {PERSONAL_INFO.email}
                 </a>
                 <button
                   onClick={handleCopyEmail}
                   id="contact-copy-email-btn"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#EEECE7] hover:bg-[#8C7851] hover:text-white border border-black/10 text-xs text-stone-700 transition-all cursor-pointer shrink-0"
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#F2EFFF] hover:bg-[#6D5AE6] hover:text-white border border-black/10 text-xs text-stone-700 transition-all cursor-pointer shrink-0"
                 >
                   {copiedEmail ? (
                     <>
@@ -87,7 +87,7 @@ export const Contact: React.FC = () => {
                     </>
                   ) : (
                     <>
-                      <Copy className="w-3.5 h-3.5 text-[#8C7851]" />
+                      <Copy className="w-3.5 h-3.5 text-[#6D5AE6]" />
                       <span>Copy Email</span>
                     </>
                   )}
@@ -95,11 +95,22 @@ export const Contact: React.FC = () => {
               </div>
             </div>
 
+            {/* Phone Contact */}
+            <div className="bg-white/90 p-6 sm:p-8 rounded-2xl border border-violet-200 relative overflow-hidden shadow-xs">
+              <div className="w-12 h-12 rounded-xl bg-violet-100 border border-violet-200 flex items-center justify-center text-violet-700 mb-4">
+                <Phone className="w-6 h-6" />
+              </div>
+              <span className="text-[10px] uppercase tracking-wider text-stone-500 font-semibold block mb-1">Phone</span>
+              <a href="tel:03288128690" className="text-base sm:text-lg font-serif text-[#1A1A1A] hover:text-violet-700 transition-colors">
+                03288128690
+              </a>
+            </div>
+
             {/* Location & Status */}
-            <div className="bg-white/90 p-6 rounded-2xl border border-black/10 flex items-center justify-between shadow-xs">
+            <div className="bg-white/90 p-6 rounded-2xl border border-violet-200 flex items-center justify-between shadow-xs">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#EEECE7] border border-black/5 flex items-center justify-center text-stone-700">
-                  <MapPin className="w-5 h-5 text-[#8C7851]" />
+                <div className="w-10 h-10 rounded-xl bg-[#F2EFFF] border border-black/5 flex items-center justify-center text-stone-700">
+                  <MapPin className="w-5 h-5 text-[#6D5AE6]" />
                 </div>
                 <div>
                   <span className="text-[10px] uppercase tracking-wider text-stone-500 block">Based In</span>
@@ -122,10 +133,10 @@ export const Contact: React.FC = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   id="contact-linkedin-link"
-                  className="flex items-center justify-between p-3 rounded-xl bg-[#FAF9F6] hover:bg-[#EEECE7] border border-black/5 hover:border-[#8C7851]/40 transition-all text-stone-800 hover:text-[#1A1A1A] group"
+                  className="flex items-center justify-between p-3 rounded-xl bg-[#FBFAFF] hover:bg-[#F2EFFF] border border-black/5 hover:border-[#6D5AE6]/40 transition-all text-stone-800 hover:text-[#1A1A1A] group"
                 >
                   <div className="flex items-center gap-2">
-                    <Linkedin className="w-4 h-4 text-[#8C7851]" />
+                    <Linkedin className="w-4 h-4 text-[#6D5AE6]" />
                     <span className="text-xs font-semibold">LinkedIn</span>
                   </div>
                   <ExternalLink className="w-3 h-3 text-stone-400 group-hover:text-[#1A1A1A]" />
@@ -136,10 +147,10 @@ export const Contact: React.FC = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   id="contact-github-link"
-                  className="flex items-center justify-between p-3 rounded-xl bg-[#FAF9F6] hover:bg-[#EEECE7] border border-black/5 hover:border-[#8C7851]/40 transition-all text-stone-800 hover:text-[#1A1A1A] group"
+                  className="flex items-center justify-between p-3 rounded-xl bg-[#FBFAFF] hover:bg-[#F2EFFF] border border-black/5 hover:border-[#6D5AE6]/40 transition-all text-stone-800 hover:text-[#1A1A1A] group"
                 >
                   <div className="flex items-center gap-2">
-                    <Github className="w-4 h-4 text-[#8C7851]" />
+                    <Github className="w-4 h-4 text-[#6D5AE6]" />
                     <span className="text-xs font-semibold">GitHub</span>
                   </div>
                   <ExternalLink className="w-3 h-3 text-stone-400 group-hover:text-[#1A1A1A]" />
@@ -150,10 +161,10 @@ export const Contact: React.FC = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   id="contact-twitter-link"
-                  className="flex items-center justify-between p-3 rounded-xl bg-[#FAF9F6] hover:bg-[#EEECE7] border border-black/5 hover:border-[#8C7851]/40 transition-all text-stone-800 hover:text-[#1A1A1A] group"
+                  className="flex items-center justify-between p-3 rounded-xl bg-[#FBFAFF] hover:bg-[#F2EFFF] border border-black/5 hover:border-[#6D5AE6]/40 transition-all text-stone-800 hover:text-[#1A1A1A] group"
                 >
                   <div className="flex items-center gap-2">
-                    <Twitter className="w-4 h-4 text-[#8C7851]" />
+                    <Twitter className="w-4 h-4 text-[#6D5AE6]" />
                     <span className="text-xs font-semibold">Twitter / X</span>
                   </div>
                   <ExternalLink className="w-3 h-3 text-stone-400 group-hover:text-[#1A1A1A]" />
@@ -164,10 +175,10 @@ export const Contact: React.FC = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   id="contact-behance-link"
-                  className="flex items-center justify-between p-3 rounded-xl bg-[#FAF9F6] hover:bg-[#EEECE7] border border-black/5 hover:border-[#8C7851]/40 transition-all text-stone-800 hover:text-[#1A1A1A] group"
+                  className="flex items-center justify-between p-3 rounded-xl bg-[#FBFAFF] hover:bg-[#F2EFFF] border border-black/5 hover:border-[#6D5AE6]/40 transition-all text-stone-800 hover:text-[#1A1A1A] group"
                 >
                   <div className="flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-[#8C7851]" />
+                    <Sparkles className="w-4 h-4 text-[#6D5AE6]" />
                     <span className="text-xs font-semibold">Behance</span>
                   </div>
                   <ExternalLink className="w-3 h-3 text-stone-400 group-hover:text-[#1A1A1A]" />
@@ -192,9 +203,9 @@ export const Contact: React.FC = () => {
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0 }}
-                    className="p-8 text-center bg-[#FAF9F6] rounded-2xl border border-[#8C7851]/40 flex flex-col items-center"
+                    className="p-8 text-center bg-[#FBFAFF] rounded-2xl border border-[#6D5AE6]/40 flex flex-col items-center"
                   >
-                    <div className="w-14 h-14 rounded-full bg-[#EEECE7] border border-[#8C7851] flex items-center justify-center text-[#8C7851] mb-4 shadow-sm">
+                    <div className="w-14 h-14 rounded-full bg-[#F2EFFF] border border-[#6D5AE6] flex items-center justify-center text-[#6D5AE6] mb-4 shadow-sm">
                       <CheckCircle2 className="w-8 h-8" />
                     </div>
                     <h4 className="text-2xl font-serif text-[#1A1A1A] mb-2">
@@ -205,7 +216,7 @@ export const Contact: React.FC = () => {
                     </p>
                     <button
                       onClick={() => setIsSubmitted(false)}
-                      className="px-6 py-2.5 rounded-full bg-[#1A1A1A] hover:bg-[#8C7851] text-white font-semibold text-[10px] uppercase tracking-wider transition-all cursor-pointer"
+                      className="px-6 py-2.5 rounded-full bg-[#1A1A1A] hover:bg-[#6D5AE6] text-white font-semibold text-[10px] uppercase tracking-wider transition-all cursor-pointer"
                     >
                       Send Another Message
                     </button>
@@ -225,7 +236,7 @@ export const Contact: React.FC = () => {
                           value={formData.name}
                           onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                           placeholder="e.g. Eleanor Vance"
-                          className="w-full px-4 py-3 rounded-xl bg-[#FAF9F6] border border-black/15 text-[#1A1A1A] placeholder:text-stone-400 text-sm focus:outline-none focus:border-[#8C7851] focus:ring-1 focus:ring-[#8C7851] transition-colors"
+                          className="w-full px-4 py-3 rounded-xl bg-[#FBFAFF] border border-black/15 text-[#1A1A1A] placeholder:text-stone-400 text-sm focus:outline-none focus:border-[#6D5AE6] focus:ring-1 focus:ring-[#6D5AE6] transition-colors"
                         />
                       </div>
 
@@ -240,7 +251,7 @@ export const Contact: React.FC = () => {
                           value={formData.email}
                           onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                           placeholder="e.g. eleanor@example.com"
-                          className="w-full px-4 py-3 rounded-xl bg-[#FAF9F6] border border-black/15 text-[#1A1A1A] placeholder:text-stone-400 text-sm focus:outline-none focus:border-[#8C7851] focus:ring-1 focus:ring-[#8C7851] transition-colors"
+                          className="w-full px-4 py-3 rounded-xl bg-[#FBFAFF] border border-black/15 text-[#1A1A1A] placeholder:text-stone-400 text-sm focus:outline-none focus:border-[#6D5AE6] focus:ring-1 focus:ring-[#6D5AE6] transition-colors"
                         />
                       </div>
                     </div>
@@ -254,7 +265,7 @@ export const Contact: React.FC = () => {
                         id="contact-subject-select"
                         value={formData.subject}
                         onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                        className="w-full px-4 py-3 rounded-xl bg-[#FAF9F6] border border-black/15 text-[#1A1A1A] text-sm focus:outline-none focus:border-[#8C7851] focus:ring-1 focus:ring-[#8C7851] transition-colors cursor-pointer"
+                        className="w-full px-4 py-3 rounded-xl bg-[#FBFAFF] border border-black/15 text-[#1A1A1A] text-sm focus:outline-none focus:border-[#6D5AE6] focus:ring-1 focus:ring-[#6D5AE6] transition-colors cursor-pointer"
                       >
                         <option value="Collaboration / Opportunity" className="bg-white">Internship / Opportunity Proposal</option>
                         <option value="Academic Collaboration" className="bg-white">Academic & Research Collaboration</option>
@@ -275,7 +286,7 @@ export const Contact: React.FC = () => {
                         value={formData.message}
                         onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                         placeholder="Share details regarding your opportunity, project timeline, or questions..."
-                        className="w-full px-4 py-3 rounded-xl bg-[#FAF9F6] border border-black/15 text-[#1A1A1A] placeholder:text-stone-400 text-sm focus:outline-none focus:border-[#8C7851] focus:ring-1 focus:ring-[#8C7851] transition-colors resize-none"
+                        className="w-full px-4 py-3 rounded-xl bg-[#FBFAFF] border border-black/15 text-[#1A1A1A] placeholder:text-stone-400 text-sm focus:outline-none focus:border-[#6D5AE6] focus:ring-1 focus:ring-[#6D5AE6] transition-colors resize-none"
                       />
                     </div>
 
@@ -284,7 +295,7 @@ export const Contact: React.FC = () => {
                       type="submit"
                       disabled={isSubmitting}
                       id="contact-submit-btn"
-                      className="w-full py-4 rounded-full bg-[#1A1A1A] hover:bg-[#8C7851] text-white font-bold text-[10px] uppercase tracking-widest transition-all duration-300 flex items-center justify-center gap-2 shadow-xs hover:shadow-md cursor-pointer disabled:opacity-50"
+                      className="w-full py-4 rounded-full bg-[#1A1A1A] hover:bg-[#6D5AE6] text-white font-bold text-[10px] uppercase tracking-widest transition-all duration-300 flex items-center justify-center gap-2 shadow-xs hover:shadow-md cursor-pointer disabled:opacity-50"
                     >
                       {isSubmitting ? (
                         <span className="flex items-center gap-2">

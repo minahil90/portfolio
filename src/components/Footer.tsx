@@ -22,10 +22,10 @@ export const Footer: React.FC = () => {
   ];
 
   return (
-    <footer className="relative bg-[#1A1A1A] text-[#FAF9F6] pt-16 pb-12 px-6 sm:px-8 border-t border-black/20">
+    <footer className="relative bg-[#1A1A1A] text-[#FBFAFF] pt-16 pb-12 px-6 sm:px-8 border-t border-black/20">
       <div className="max-w-7xl mx-auto flex flex-col items-center text-center">
         {/* Brand Emblem */}
-        <div className="w-12 h-12 rounded-full bg-[#8C7851] flex items-center justify-center text-white font-bold text-sm tracking-wider shadow-sm mb-6">
+        <div className="w-12 h-12 rounded-full bg-[#6D5AE6] flex items-center justify-center text-white font-bold text-sm tracking-wider shadow-sm mb-6">
           MT
         </div>
 
@@ -35,7 +35,7 @@ export const Footer: React.FC = () => {
         </h2>
 
         {/* Subtitle / Role */}
-        <p className="text-xs uppercase tracking-widest text-[#B8A38E] font-medium mb-8">
+        <p className="text-xs uppercase tracking-widest text-[#A78BFA] font-medium mb-8">
           Student • Creative Thinker • Future Professional
         </p>
 
@@ -45,7 +45,7 @@ export const Footer: React.FC = () => {
             <a
               key={link.name}
               href={link.href}
-              className="hover:text-[#8C7851] transition-colors"
+              className="hover:text-[#6D5AE6] transition-colors"
             >
               {link.name}
             </a>
@@ -59,7 +59,7 @@ export const Footer: React.FC = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Minahil Tariq on LinkedIn"
-            className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-stone-300 hover:text-white hover:border-[#8C7851] hover:bg-[#8C7851]/20 transition-all"
+            className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-stone-300 hover:text-white hover:border-[#6D5AE6] hover:bg-[#6D5AE6]/20 transition-all"
           >
             <Linkedin className="w-4 h-4" />
           </a>
@@ -68,7 +68,7 @@ export const Footer: React.FC = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Minahil Tariq on GitHub"
-            className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-stone-300 hover:text-white hover:border-[#8C7851] hover:bg-[#8C7851]/20 transition-all"
+            className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-stone-300 hover:text-white hover:border-[#6D5AE6] hover:bg-[#6D5AE6]/20 transition-all"
           >
             <Github className="w-4 h-4" />
           </a>
@@ -77,14 +77,14 @@ export const Footer: React.FC = () => {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Minahil Tariq on Twitter"
-            className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-stone-300 hover:text-white hover:border-[#8C7851] hover:bg-[#8C7851]/20 transition-all"
+            className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-stone-300 hover:text-white hover:border-[#6D5AE6] hover:bg-[#6D5AE6]/20 transition-all"
           >
             <Twitter className="w-4 h-4" />
           </a>
           <a
             href={`mailto:${PERSONAL_INFO.email}`}
             aria-label="Email Minahil Tariq"
-            className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-stone-300 hover:text-white hover:border-[#8C7851] hover:bg-[#8C7851]/20 transition-all"
+            className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-stone-300 hover:text-white hover:border-[#6D5AE6] hover:bg-[#6D5AE6]/20 transition-all"
           >
             <Mail className="w-4 h-4" />
           </a>
@@ -104,10 +104,10 @@ export const Footer: React.FC = () => {
           <button
             onClick={scrollToTop}
             id="footer-back-to-top-btn"
-            className="flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-stone-300 hover:text-white hover:border-[#8C7851] hover:bg-[#8C7851]/20 transition-all cursor-pointer text-xs"
+            className="flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-stone-300 hover:text-white hover:border-[#6D5AE6] hover:bg-[#6D5AE6]/20 transition-all cursor-pointer text-xs"
           >
             <span>Back to Top</span>
-            <ArrowUp className="w-3.5 h-3.5 text-[#8C7851]" />
+            <ArrowUp className="w-3.5 h-3.5 text-[#6D5AE6]" />
           </button>
         </div>
       </div>

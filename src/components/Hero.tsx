@@ -15,8 +15,8 @@ export const Hero: React.FC<HeroProps> = ({ onExploreJourney, onGetInTouch }) =>
       className="relative min-h-[92vh] lg:min-h-screen flex items-center justify-center pt-28 pb-16 px-6 sm:px-8 overflow-hidden mesh-bg"
     >
       {/* Ambient background glows */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#B8A38E]/10 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-10 left-10 w-[350px] h-[350px] bg-[#8C7851]/8 rounded-full blur-[120px] pointer-events-none" />
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#A78BFA]/10 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute bottom-10 left-10 w-[350px] h-[350px] bg-[#6D5AE6]/8 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center relative z-10">
         {/* Left Column: Hero Text & Philosophy */}
@@ -28,14 +28,14 @@ export const Hero: React.FC<HeroProps> = ({ onExploreJourney, onGetInTouch }) =>
         >
           {/* Eyebrow & Status */}
           <div className="flex flex-wrap items-center gap-3 mb-6">
-            <p className="text-[10px] uppercase tracking-[0.3em] font-semibold text-[#8C7851]">
+            <p className="text-[10px] uppercase tracking-[0.3em] font-semibold text-[#6D5AE6]">
               Personal Brand & Portfolio
             </p>
-            <span className="w-1.5 h-1.5 rounded-full bg-[#8C7851]"></span>
+            <span className="w-1.5 h-1.5 rounded-full bg-[#6D5AE6]"></span>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/80 border border-black/10 text-[10px] uppercase tracking-wider font-semibold text-[#1A1A1A] shadow-xs">
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#8C7851] opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#8C7851]"></span>
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#6D5AE6] opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-[#6D5AE6]"></span>
               </span>
               <span>{PERSONAL_INFO.status}</span>
             </div>
@@ -44,20 +44,20 @@ export const Hero: React.FC<HeroProps> = ({ onExploreJourney, onGetInTouch }) =>
           {/* Main Name Heading - Artistic Flair Typography */}
           <h1 className="text-5xl sm:text-7xl lg:text-8xl font-serif text-[#1A1A1A] leading-[0.9] tracking-tight mb-6">
             Minahil<br />
-            <span className="italic ml-6 sm:ml-10 text-[#8C7851]">Tariq</span>
+            <span className="italic ml-6 sm:ml-10 text-[#6D5AE6]">Tariq</span>
           </h1>
 
           {/* Subtitle & Role */}
           <div className="flex flex-wrap items-center gap-2 text-sm sm:text-base font-medium text-[#1A1A1A] tracking-wide mb-4">
-            <span className="font-serif italic text-lg sm:text-xl text-[#8C7851]">
+            <span className="font-serif italic text-lg sm:text-xl text-[#6D5AE6]">
               Student
             </span>
             <span className="text-stone-300">•</span>
-            <span className="font-serif italic text-lg sm:text-xl text-[#8C7851]">
+            <span className="font-serif italic text-lg sm:text-xl text-[#6D5AE6]">
               Creative Thinker
             </span>
             <span className="text-stone-300">•</span>
-            <span className="font-serif italic text-lg sm:text-xl text-[#8C7851]">
+            <span className="font-serif italic text-lg sm:text-xl text-[#6D5AE6]">
               Future Professional
             </span>
           </div>
@@ -81,7 +81,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreJourney, onGetInTouch }) =>
             <button
               onClick={onGetInTouch}
               id="hero-contact-btn"
-              className="px-7 py-3.5 bg-[#B8A38E] text-white text-[10px] uppercase tracking-widest font-bold hover:bg-[#8C7851] transition-colors cursor-pointer flex items-center justify-center gap-2 shadow-sm"
+              className="px-7 py-3.5 bg-[#A78BFA] text-white text-[10px] uppercase tracking-widest font-bold hover:bg-[#6D5AE6] transition-colors cursor-pointer flex items-center justify-center gap-2 shadow-sm"
             >
               <span>Get In Touch</span>
               <Send className="w-3 h-3" />
@@ -92,15 +92,15 @@ export const Hero: React.FC<HeroProps> = ({ onExploreJourney, onGetInTouch }) =>
           <div className="w-full pt-6 border-t border-black/10">
             <div className="grid grid-cols-3 gap-4">
               <div>
-                <p className="text-xl sm:text-2xl font-serif italic text-[#8C7851]">01</p>
+                <p className="text-xl sm:text-2xl font-serif italic text-[#6D5AE6]">01</p>
                 <p className="text-[9px] uppercase tracking-widest text-stone-500 font-semibold">Student</p>
               </div>
               <div>
-                <p className="text-xl sm:text-2xl font-serif italic text-[#8C7851]">02</p>
+                <p className="text-xl sm:text-2xl font-serif italic text-[#6D5AE6]">02</p>
                 <p className="text-[9px] uppercase tracking-widest text-stone-500 font-semibold">Creative</p>
               </div>
               <div>
-                <p className="text-xl sm:text-2xl font-serif italic text-[#8C7851]">03</p>
+                <p className="text-xl sm:text-2xl font-serif italic text-[#6D5AE6]">03</p>
                 <p className="text-[9px] uppercase tracking-widest text-stone-500 font-semibold">Professional</p>
               </div>
             </div>
@@ -128,11 +128,11 @@ export const Hero: React.FC<HeroProps> = ({ onExploreJourney, onGetInTouch }) =>
             </div>
 
             {/* Floating Quote Card */}
-            <div className="absolute -bottom-4 -left-4 w-40 sm:w-44 bg-[#FAF9F6]/95 border border-black/10 p-4 backdrop-blur-md shadow-xl flex flex-col justify-center text-center">
+            <div className="absolute -bottom-4 -left-4 w-40 sm:w-44 bg-[#FBFAFF]/95 border border-black/10 p-4 backdrop-blur-md shadow-xl flex flex-col justify-center text-center">
               <p className="text-xs font-serif leading-snug italic text-[#1A1A1A]">
                 “Continuous learning is the essence of growth.”
               </p>
-              <span className="text-[8px] uppercase tracking-widest text-[#8C7851] font-semibold mt-2">
+              <span className="text-[8px] uppercase tracking-widest text-[#6D5AE6] font-semibold mt-2">
                 Minahil Tariq
               </span>
             </div>
@@ -150,7 +150,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreJourney, onGetInTouch }) =>
                 {['Web Dev', 'Creativity', 'Research', 'Leadership', 'Communication'].map((skill) => (
                   <span
                     key={skill}
-                    className="text-[9px] border border-black/10 px-2 py-0.5 rounded-full bg-white text-stone-700 hover:border-[#B8A38E] transition-colors"
+                    className="text-[9px] border border-black/10 px-2 py-0.5 rounded-full bg-white text-stone-700 hover:border-[#A78BFA] transition-colors"
                   >
                     {skill}
                   </span>
@@ -161,16 +161,16 @@ export const Hero: React.FC<HeroProps> = ({ onExploreJourney, onGetInTouch }) =>
             {/* Dark Contrast Education Snapshot */}
             <div className="bg-[#1A1A1A] text-white p-4 rounded-xl shadow-md flex flex-col justify-between">
               <div>
-                <h3 className="text-[10px] uppercase tracking-widest font-bold mb-3 text-[#B8A38E] flex items-center gap-1.5">
+                <h3 className="text-[10px] uppercase tracking-widest font-bold mb-3 text-[#A78BFA] flex items-center gap-1.5">
                   <BookOpen className="w-3 h-3" />
                   Education
                 </h3>
                 <div className="space-y-2.5">
-                  <div className="border-l border-[#B8A38E]/40 pl-3 py-0.5">
+                  <div className="border-l border-[#A78BFA]/40 pl-3 py-0.5">
                     <p className="text-[10px] font-bold text-stone-100">Bachelor of Science</p>
                     <p className="text-[9px] text-stone-400 italic">2022 — Present</p>
                   </div>
-                  <div className="border-l border-[#B8A38E]/40 pl-3 py-0.5">
+                  <div className="border-l border-[#A78BFA]/40 pl-3 py-0.5">
                     <p className="text-[10px] font-bold text-stone-100">Higher Secondary</p>
                     <p className="text-[9px] text-stone-400 italic">2020 — 2022</p>
                   </div>
@@ -178,8 +178,8 @@ export const Hero: React.FC<HeroProps> = ({ onExploreJourney, onGetInTouch }) =>
               </div>
 
               <div className="mt-4 pt-3 border-t border-white/10 flex items-center justify-between">
-                <span className="text-[8px] uppercase tracking-widest text-[#B8A38E]">Islamabad</span>
-                <Sparkles className="w-3 h-3 text-[#B8A38E]" />
+                <span className="text-[8px] uppercase tracking-widest text-[#A78BFA]">Lahore</span>
+                <Sparkles className="w-3 h-3 text-[#A78BFA]" />
               </div>
             </div>
           </div>
@@ -195,7 +195,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreJourney, onGetInTouch }) =>
           <motion.div
             animate={{ y: [0, 6, 0] }}
             transition={{ duration: 1.5, repeat: Infinity, ease: 'easeInOut' }}
-            className="w-1 h-1.5 rounded-full bg-[#8C7851]"
+            className="w-1 h-1.5 rounded-full bg-[#6D5AE6]"
           />
         </div>
       </div>

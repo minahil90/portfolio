@@ -31,20 +31,20 @@ export const Achievements: React.FC = () => {
   };
 
   return (
-    <section id="achievements" className="py-24 sm:py-32 px-6 sm:px-8 relative bg-[#FAF9F6] border-t border-black/10">
+    <section id="achievements" className="py-24 sm:py-32 px-6 sm:px-8 relative bg-[#FBFAFF] border-t border-black/10">
       {/* Background ambient lighting */}
-      <div className="absolute top-1/3 left-1/3 w-[450px] h-[450px] bg-[#B8A38E]/10 rounded-full blur-[150px] pointer-events-none" />
+      <div className="absolute top-1/3 left-1/3 w-[450px] h-[450px] bg-[#A78BFA]/10 rounded-full blur-[150px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-16 gap-6">
           <div>
-            <div className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.25em] font-semibold text-[#8C7851] mb-3">
-              <span className="w-6 h-[1px] bg-[#8C7851]"></span>
+            <div className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.25em] font-semibold text-[#6D5AE6] mb-3">
+              <span className="w-6 h-[1px] bg-[#6D5AE6]"></span>
               <span>Credentials & Recognition</span>
             </div>
             <h2 className="text-4xl sm:text-5xl md:text-6xl font-serif font-normal tracking-tight text-[#1A1A1A] leading-none">
-              ACHIEVEMENTS & <span className="italic text-[#8C7851]">CERTIFICATES</span>
+              ACHIEVEMENTS & <span className="italic text-[#6D5AE6]">CERTIFICATES</span>
             </h2>
           </div>
           <p className="text-stone-600 text-sm sm:text-base max-w-md">
@@ -62,8 +62,8 @@ export const Achievements: React.FC = () => {
                 onClick={() => setSelectedFilter(filter)}
                 className={`px-4 py-2 text-[10px] uppercase tracking-wider font-bold transition-all duration-300 cursor-pointer ${
                   isActive
-                    ? 'bg-[#B8A38E] text-white shadow-xs'
-                    : 'bg-white text-stone-700 border border-black/10 hover:border-[#8C7851] hover:text-[#1A1A1A]'
+                    ? 'bg-[#A78BFA] text-white shadow-xs'
+                    : 'bg-white text-stone-700 border border-black/10 hover:border-[#6D5AE6] hover:text-[#1A1A1A]'
                 }`}
               >
                 {filter}
@@ -84,24 +84,24 @@ export const Achievements: React.FC = () => {
                 exit={{ opacity: 0, scale: 0.95 }}
                 transition={{ duration: 0.4, delay: index * 0.05 }}
                 whileHover={{ y: -4 }}
-                className="bg-white/90 p-6 sm:p-7 rounded-2xl border border-black/10 hover:border-[#8C7851]/50 transition-all duration-300 flex flex-col justify-between group shadow-xs hover:shadow-md"
+                className="bg-white/90 p-6 sm:p-7 rounded-2xl border border-black/10 hover:border-[#6D5AE6]/50 transition-all duration-300 flex flex-col justify-between group shadow-xs hover:shadow-md"
               >
                 <div>
                   {/* Top Bar */}
                   <div className="flex items-center justify-between mb-4">
-                    <div className="w-10 h-10 rounded-xl bg-[#EEECE7] border border-black/5 flex items-center justify-center text-[#8C7851] group-hover:scale-105 transition-transform">
+                    <div className="w-10 h-10 rounded-xl bg-[#F2EFFF] border border-black/5 flex items-center justify-center text-[#6D5AE6] group-hover:scale-105 transition-transform">
                       {getCategoryIcon(item.category)}
                     </div>
-                    <span className="text-[9px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#EEECE7] text-[#1A1A1A] border border-black/10">
+                    <span className="text-[9px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-[#F2EFFF] text-[#1A1A1A] border border-black/10">
                       {item.badge}
                     </span>
                   </div>
 
                   {/* Title & Issuer */}
-                  <h3 className="text-lg sm:text-xl font-serif text-[#1A1A1A] mb-1 group-hover:text-[#8C7851] transition-colors">
+                  <h3 className="text-lg sm:text-xl font-serif text-[#1A1A1A] mb-1 group-hover:text-[#6D5AE6] transition-colors">
                     {item.title}
                   </h3>
-                  <div className="flex items-center justify-between text-xs text-[#8C7851] mb-3">
+                  <div className="flex items-center justify-between text-xs text-[#6D5AE6] mb-3">
                     <span className="font-medium text-stone-700">{item.issuer}</span>
                     <span className="text-stone-500 font-mono text-[11px]">{item.year}</span>
                   </div>
@@ -120,7 +120,7 @@ export const Achievements: React.FC = () => {
                     </span>
                     <button
                       onClick={(e) => handleCopyId(item.verificationId!, e)}
-                      className="text-[10px] uppercase tracking-wider font-bold text-[#8C7851] hover:underline flex items-center gap-1 cursor-pointer"
+                      className="text-[10px] uppercase tracking-wider font-bold text-[#6D5AE6] hover:underline flex items-center gap-1 cursor-pointer"
                     >
                       {copiedId === item.verificationId ? (
                         <>

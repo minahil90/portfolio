@@ -47,24 +47,24 @@ export const Skills: React.FC = () => {
   };
 
   return (
-    <section id="skills" className="py-24 sm:py-32 px-6 sm:px-8 relative bg-[#FAF9F6] border-t border-black/10">
+    <section id="skills" className="py-24 sm:py-32 px-6 sm:px-8 relative bg-[#FBFAFF] border-t border-black/10">
       {/* Ambient background lighting */}
-      <div className="absolute top-1/3 left-1/4 w-[450px] h-[450px] bg-[#B8A38E]/10 rounded-full blur-[150px] pointer-events-none" />
+      <div className="absolute top-1/3 left-1/4 w-[450px] h-[450px] bg-[#A78BFA]/10 rounded-full blur-[150px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-16 gap-6">
           <div>
-            <div className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.25em] font-semibold text-[#8C7851] mb-3">
-              <span className="w-6 h-[1px] bg-[#8C7851]"></span>
+            <div className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.25em] font-semibold text-[#6D5AE6] mb-3">
+              <span className="w-6 h-[1px] bg-[#6D5AE6]"></span>
               <span>Capabilities & Toolkit</span>
             </div>
             <h2 className="text-4xl sm:text-5xl md:text-6xl font-serif font-normal tracking-tight text-[#1A1A1A] leading-none">
-              SKILLS & <span className="italic text-[#8C7851]">EXPERTISE</span>
+              SKILLS & <span className="italic text-[#6D5AE6]">EXPERTISE</span>
             </h2>
           </div>
           <p className="text-stone-600 text-sm sm:text-base max-w-md">
-            Interactive competencies spanning modern software engineering, visual aesthetics, leadership, and rigorous research methodologies.
+            Building my Python programming skills and learning about machine learning as I work toward a career as a Machine Learning Engineer.
           </p>
         </div>
 
@@ -78,8 +78,8 @@ export const Skills: React.FC = () => {
                 onClick={() => setActiveCategory(cat)}
                 className={`px-4 py-2 text-[10px] uppercase tracking-wider font-bold transition-all duration-300 cursor-pointer ${
                   isActive
-                    ? 'bg-[#B8A38E] text-white shadow-xs'
-                    : 'bg-white text-stone-700 border border-black/10 hover:border-[#8C7851] hover:text-[#1A1A1A]'
+                    ? 'bg-[#A78BFA] text-white shadow-xs'
+                    : 'bg-white text-stone-700 border border-black/10 hover:border-[#6D5AE6] hover:text-[#1A1A1A]'
                 }`}
               >
                 {cat}
@@ -106,23 +106,23 @@ export const Skills: React.FC = () => {
                 onClick={() => setSelectedSkill(selectedSkill?.id === skill.id ? null : skill)}
                 className={`group bg-white/90 p-6 rounded-2xl border cursor-pointer transition-all duration-300 relative flex flex-col justify-between shadow-xs ${
                   selectedSkill?.id === skill.id
-                    ? 'border-[#8C7851] bg-[#FAF9F6] shadow-md ring-1 ring-[#8C7851]/30'
-                    : 'border-black/10 hover:border-[#8C7851]/50 hover:bg-white'
+                    ? 'border-[#6D5AE6] bg-[#FBFAFF] shadow-md ring-1 ring-[#6D5AE6]/30'
+                    : 'border-black/10 hover:border-[#6D5AE6]/50 hover:bg-white'
                 }`}
               >
                 <div>
                   {/* Top Bar: Icon & Category Tag */}
                   <div className="flex items-center justify-between mb-5">
-                    <div className="w-11 h-11 rounded-xl bg-[#EEECE7] border border-black/5 flex items-center justify-center text-[#8C7851] group-hover:scale-105 group-hover:bg-[#8C7851] group-hover:text-white transition-all duration-300">
+                    <div className="w-11 h-11 rounded-xl bg-[#F2EFFF] border border-black/5 flex items-center justify-center text-[#6D5AE6] group-hover:scale-105 group-hover:bg-[#6D5AE6] group-hover:text-white transition-all duration-300">
                       {getIcon(skill.iconName)}
                     </div>
-                    <span className="text-[9px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#FAF9F6] border border-black/10 text-stone-600 font-semibold">
+                    <span className="text-[9px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#FBFAFF] border border-black/10 text-stone-600 font-semibold">
                       {skill.level}
                     </span>
                   </div>
 
                   {/* Skill Title */}
-                  <h3 className="text-xl font-serif text-[#1A1A1A] mb-2 group-hover:text-[#8C7851] transition-colors">
+                  <h3 className="text-xl font-serif text-[#1A1A1A] mb-2 group-hover:text-[#6D5AE6] transition-colors">
                     {skill.name}
                   </h3>
 
@@ -138,19 +138,19 @@ export const Skills: React.FC = () => {
                     {skill.tools.slice(0, 3).map((tool, i) => (
                       <span
                         key={i}
-                        className="text-[10px] px-2 py-0.5 rounded-full bg-[#FAF9F6] text-stone-700 border border-black/10"
+                        className="text-[10px] px-2 py-0.5 rounded-full bg-[#FBFAFF] text-stone-700 border border-black/10"
                       >
                         {tool}
                       </span>
                     ))}
                     {skill.tools.length > 3 && (
-                      <span className="text-[9px] px-1.5 py-0.5 rounded-full text-[#8C7851] font-semibold self-center">
+                      <span className="text-[9px] px-1.5 py-0.5 rounded-full text-[#6D5AE6] font-semibold self-center">
                         +{skill.tools.length - 3} more
                       </span>
                     )}
                   </div>
 
-                  <div className="flex items-center justify-between text-[10px] uppercase tracking-wider font-bold text-[#8C7851] pt-1">
+                  <div className="flex items-center justify-between text-[10px] uppercase tracking-wider font-bold text-[#6D5AE6] pt-1">
                     <span>{selectedSkill?.id === skill.id ? 'Hide details' : 'Explore scope'}</span>
                     <ChevronRight className={`w-3.5 h-3.5 transition-transform duration-300 ${selectedSkill?.id === skill.id ? 'rotate-90' : 'group-hover:translate-x-1'}`} />
                   </div>
@@ -162,15 +162,15 @@ export const Skills: React.FC = () => {
                     initial={{ opacity: 0, height: 0 }}
                     animate={{ opacity: 1, height: 'auto' }}
                     exit={{ opacity: 0, height: 0 }}
-                    className="mt-4 pt-4 border-t border-[#8C7851]/30"
+                    className="mt-4 pt-4 border-t border-[#6D5AE6]/30"
                   >
                     <div className="text-[10px] uppercase tracking-wider text-stone-700 font-bold mb-2 flex items-center gap-1.5">
-                      <Layers className="w-3.5 h-3.5 text-[#8C7851]" />
+                      <Layers className="w-3.5 h-3.5 text-[#6D5AE6]" />
                       <span>Full Skillset & Methods:</span>
                     </div>
                     <div className="flex flex-wrap gap-1.5">
                       {skill.tools.map((t, idx) => (
-                        <span key={idx} className="text-[10px] px-2 py-0.5 rounded-full bg-[#EEECE7] text-[#1A1A1A] border border-black/10">
+                        <span key={idx} className="text-[10px] px-2 py-0.5 rounded-full bg-[#F2EFFF] text-[#1A1A1A] border border-black/10">
                           {t}
                         </span>
                       ))}

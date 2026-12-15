@@ -7,7 +7,7 @@ export const PERSONAL_INFO = {
   heroStatement: "“I’m Minahil Tariq — a curious student passionate about learning, creativity, technology, and building meaningful work.”",
   aboutIntro: "I am an ambitious student with an insatiable appetite for discovery, problem-solving, and creative exploration. Sitting at the intersection of modern technology and thoughtful design, I strive to turn complex concepts into intuitive, impactful solutions. I believe that dedication, collaborative empathy, and continuous learning are the foundations of meaningful leadership.",
   email: "tariqmehmoodawan658@gmail.com",
-  location: "Islamabad, Pakistan",
+  location: "Lahore, Pakistan",
   status: "Open for Internships & Projects",
   socialLinks: {
     linkedin: "https://linkedin.com/in/minahil-tariq",
@@ -42,6 +42,24 @@ export const PERSONAL_INFO = {
 };
 
 export const SKILLS_DATA: SkillItem[] = [
+  {
+    id: "python",
+    name: "Python",
+    category: "Technical & Web",
+    level: "Knowledge",
+    description: "Familiar with Python and continuing to strengthen programming fundamentals through regular practice and projects.",
+    tools: ["Python", "Programming Fundamentals", "Practice Projects"],
+    iconName: "Code"
+  },
+  {
+    id: "machine-learning",
+    name: "Machine Learning",
+    category: "Research & Learning",
+    level: "Learning",
+    description: "Exploring machine learning and related AI fields, with a focus on building understanding through practical projects.",
+    tools: ["Machine Learning", "Deep Learning", "Generative AI", "Large Language Models"],
+    iconName: "Cpu"
+  },
   {
     id: "web-dev",
     name: "Web Development",
@@ -119,70 +137,29 @@ export const SKILLS_DATA: SkillItem[] = [
 export const EDUCATION_DATA: EducationItem[] = [
   {
     id: "edu-1",
-    institution: "National University of Sciences & Technology / Premier Institute",
-    degree: "Bachelor of Science",
-    field: "Computer Science / Information Technology",
-    period: "2023 — Present",
+    institution: "Virtual University of Pakistan",
+    degree: "Associate Degree Program (ADP)",
+    field: "Information Technology",
+    period: "In Progress",
     status: "In Progress",
-    location: "Islamabad, Pakistan",
-    gradeOrDistinction: "Distinction Track (Top 5% of Class)",
-    description: "Pursuing rigorous foundational coursework in computing, algorithmic thinking, software engineering methodologies, human-computer interaction, and computational problem solving.",
-    achievements: [
-      "Recipient of Academic Merit Scholarship for semester excellence",
-      "Elected Student Representative for Academic Inquiry Committee",
-      "Led university peer mentoring study circles in Web Technologies and Logic"
-    ],
-    keyCourses: [
-      "Data Structures & Algorithms",
-      "Web Technologies & Frameworks",
-      "Object-Oriented Programming",
-      "Database Management Systems",
-      "Discrete Mathematics"
-    ]
+    location: "Pakistan",
+    gradeOrDistinction: "Currently Studying",
+    description: "Currently pursuing an Associate Degree in Information Technology at Virtual University of Pakistan.",
+    achievements: ["ADP IT student"],
+    keyCourses: ["Information Technology"]
   },
   {
     id: "edu-2",
-    institution: "Army Public College / Premier Higher Secondary College",
-    degree: "Higher Secondary School Certificate (HSSC)",
-    field: "Pre-Engineering / Computer Sciences",
-    period: "2021 — 2023",
+    institution: "Higher Secondary Education",
+    degree: "Intermediate in Computer Science (ICS)",
+    field: "Physics",
+    period: "Completed",
     status: "Completed",
-    location: "Rawalpindi / Islamabad",
-    gradeOrDistinction: "A+ Grade (90%+ Academic Standing)",
-    description: "Completed comprehensive advanced science and mathematics curriculum with a strong focus on physics, advanced mathematics, logic, and analytical problem-solving.",
-    achievements: [
-      "Awarded High Achiever Shield for College Academic Distinction",
-      "Head of Science & Tech Exhibition Organizing Committee",
-      "Active participant in Inter-College Mathematics and Debate Olympiads"
-    ],
-    keyCourses: [
-      "Advanced Mathematics & Calculus",
-      "Physics & Mechanics",
-      "Computer Science Fundamentals",
-      "English Literature & Composition"
-    ]
-  },
-  {
-    id: "edu-3",
-    institution: "Army Public School / Beaconhouse School System",
-    degree: "Secondary School Certificate (Matriculation / O-Levels)",
-    field: "Science & Computer Studies",
-    period: "2019 — 2021",
-    status: "Completed",
-    location: "Islamabad",
-    gradeOrDistinction: "Straight A* / Outstanding Distinction",
-    description: "Formed fundamental core values in scientific inquiry, creative writing, digital literacy, and extracurricular leadership.",
-    achievements: [
-      "Valedictorian / Top Honor Roll in Sciences",
-      "President of the Creative Arts and Debating Society",
-      "Gold Medalist in Annual Science Project Showcase"
-    ],
-    keyCourses: [
-      "Mathematics",
-      "Computer Applications",
-      "General Sciences",
-      "Civic Studies & Ethics"
-    ]
+    location: "Pakistan",
+    gradeOrDistinction: "Completed",
+    description: "Completed ICS with Physics.",
+    achievements: ["Completed Intermediate in Computer Science (ICS)"],
+    keyCourses: ["Physics"]
   }
 ];
 

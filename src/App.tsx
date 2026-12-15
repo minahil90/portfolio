@@ -36,7 +36,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF9F6] text-[#1A1A1A] selection:bg-[#8C7851] selection:text-white">
+    <div className="min-h-screen bg-[#FBFAFF] text-[#1A1A1A] selection:bg-[#6D5AE6] selection:text-white">
       {/* Top Sticky Navigation */}
       <Navbar onOpenResume={() => setIsResumeOpen(true)} />
 
