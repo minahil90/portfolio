@@ -9,9 +9,6 @@ import { Hero } from './components/Hero';
 import { About } from './components/About';
 import { Skills } from './components/Skills';
 import { Education } from './components/Education';
-import { Projects } from './components/Projects';
-import { Achievements } from './components/Achievements';
-import { Interests } from './components/Interests';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { ResumeModal } from './components/ResumeModal';
@@ -36,7 +33,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FBFAFF] text-[#1A1A1A] selection:bg-[#6D5AE6] selection:text-white">
+    <div className="min-h-screen bg-[#0C0812] text-[#F7F2FC] selection:bg-[#8B43C7] selection:text-white">
       {/* Top Sticky Navigation */}
       <Navbar onOpenResume={() => setIsResumeOpen(true)} />
 
@@ -57,16 +54,7 @@ export default function App() {
         {/* 4. Education Vertical Timeline */}
         <Education />
 
-        {/* 5. Featured Projects Gallery */}
-        <Projects />
-
-        {/* 6. Achievements & Certificates */}
-        <Achievements />
-
-        {/* 7. My Interests Section */}
-        <Interests />
-
-        {/* 8. Contact Section */}
+        {/* Contact */}
         <Contact />
       </main>
 

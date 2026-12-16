@@ -1,155 +1,48 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { motion } from 'motion/react';
-import { GraduationCap, Calendar, MapPin, Award, BookCheck, ChevronDown } from 'lucide-react';
+import { GraduationCap, MapPin } from 'lucide-react';
 import { EDUCATION_DATA } from '../data/portfolioData';
 
-export const Education: React.FC = () => {
-  const [expandedId, setExpandedId] = useState<string | null>(EDUCATION_DATA[0].id);
-
-  const toggleExpand = (id: string) => {
-    setExpandedId(expandedId === id ? null : id);
-  };
-
-  return (
-    <section id="education" className="py-24 sm:py-32 px-6 sm:px-8 relative bg-[#FBFAFF] border-t border-black/10">
-      {/* Background ambient lighting */}
-      <div className="absolute top-1/2 left-0 w-[400px] h-[400px] bg-[#A78BFA]/10 rounded-full blur-[140px] pointer-events-none" />
-
-      <div className="max-w-5xl mx-auto">
-        {/* Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16 sm:mb-20">
-          <div className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.25em] font-semibold text-[#6D5AE6] mb-3">
-            <span className="w-6 h-[1px] bg-[#6D5AE6]"></span>
-            <span>Academic Milestones</span>
-            <span className="w-6 h-[1px] bg-[#6D5AE6]"></span>
-          </div>
-          <h2 className="text-4xl sm:text-5xl md:text-6xl font-serif font-normal tracking-tight text-[#1A1A1A] mb-4">
-            EDUCATIONAL <span className="italic text-[#6D5AE6]">JOURNEY</span>
-          </h2>
-          <p className="text-stone-600 text-sm sm:text-base">
-            A structured vertical trajectory of rigorous academic study, foundational sciences, and distinction honors.
-          </p>
+export const Education: React.FC = () => (
+  <section id="education" className="py-24 sm:py-32 px-6 sm:px-8 relative bg-[#0C0812] border-t border-white/10">
+    <div className="absolute top-1/2 left-0 w-[400px] h-[400px] bg-[#B568E8]/10 rounded-full blur-[140px] pointer-events-none" />
+    <div className="max-w-5xl mx-auto relative">
+      <div className="text-center max-w-2xl mx-auto mb-16">
+        <div className="inline-flex items-center gap-2 text-[10px] uppercase tracking-[0.25em] font-semibold text-[#B568E8] mb-3">
+          <span className="w-6 h-px bg-[#B568E8]" /> Education
         </div>
-
-        {/* Modern Vertical Timeline */}
-        <div className="relative">
-          {/* Central Vertical Line */}
-          <div className="absolute left-4 md:left-1/2 top-0 bottom-0 -translate-x-1/2 w-[2px] bg-gradient-to-b from-[#6D5AE6] via-[#A78BFA]/40 to-transparent" />
-
-          <div className="space-y-12 sm:space-y-16">
-            {EDUCATION_DATA.map((item, index) => {
-              const isEven = index % 2 === 0;
-              const isExpanded = expandedId === item.id;
-
-              return (
-                <div
-                  key={item.id}
-                  className={`relative flex flex-col md:flex-row items-start ${
-                    isEven ? 'md:flex-row-reverse' : ''
-                  }`}
-                >
-                  {/* Timeline Node */}
-                  <div className="absolute left-4 md:left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-[#FBFAFF] border-2 border-[#6D5AE6] flex items-center justify-center text-[#6D5AE6] z-20 shadow-sm">
-                    <GraduationCap className="w-4 h-4" />
-                  </div>
-
-                  {/* Content Box */}
-                  <div className="ml-12 md:ml-0 md:w-1/2 md:px-8 w-full">
-                    <motion.div
-                      whileHover={{ y: -3 }}
-                      onClick={() => toggleExpand(item.id)}
-                      className={`bg-white/90 p-6 sm:p-8 rounded-2xl border transition-all duration-300 cursor-pointer shadow-xs ${
-                        isExpanded
-                          ? 'border-[#6D5AE6] bg-[#FBFAFF] shadow-md ring-1 ring-[#6D5AE6]/20'
-                          : 'border-black/10 hover:border-[#6D5AE6]/40'
-                      }`}
-                    >
-                      {/* Period Badge & Status */}
-                      <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <div className="flex items-center gap-1.5 text-xs text-[#6D5AE6] font-semibold tracking-wide">
-                          <Calendar className="w-3.5 h-3.5" />
-                          <span>{item.period}</span>
-                        </div>
-                        <span className="text-[10px] uppercase font-bold tracking-widest px-2.5 py-0.5 rounded-full bg-[#F2EFFF] text-[#1A1A1A] border border-black/10">
-                          {item.gradeOrDistinction}
-                        </span>
-                      </div>
-
-                      {/* Degree & Field */}
-                      <h3 className="text-xl sm:text-2xl font-serif text-[#1A1A1A] mb-1">
-                        {item.degree}
-                      </h3>
-                      <p className="text-sm font-semibold text-[#6D5AE6] mb-2 font-sans">
-                        {item.field}
-                      </p>
-
-                      {/* Institution & Location */}
-                      <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 text-xs text-stone-500 mb-4 pb-4 border-b border-black/10">
-                        <span className="font-semibold text-stone-800">{item.institution}</span>
-                        <span className="hidden sm:inline-block text-stone-300">•</span>
-                        <span className="flex items-center gap-1">
-                          <MapPin className="w-3 h-3 text-stone-400" />
-                          {item.location}
-                        </span>
-                      </div>
-
-                      {/* Short Description */}
-                      <p className="text-xs sm:text-sm text-stone-600 leading-relaxed mb-4">
-                        {item.description}
-                      </p>
-
-                      {/* Expand/Collapse Toggle */}
-                      <div className="flex items-center justify-between text-[10px] uppercase tracking-wider font-bold text-[#6D5AE6] pt-2">
-                        <span>{isExpanded ? 'Hide coursework & achievements' : 'View achievements & coursework'}</span>
-                        <ChevronDown className={`w-4 h-4 transition-transform duration-300 ${isExpanded ? 'rotate-180' : ''}`} />
-                      </div>
-
-                      {/* Expanded Section */}
-                      {isExpanded && (
-                        <div className="mt-4 pt-4 border-t border-black/10 space-y-4">
-                          {/* Key Achievements */}
-                          <div>
-                            <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1A1A1A] mb-2">
-                              <Award className="w-3.5 h-3.5 text-[#6D5AE6]" />
-                              <span>Academic Achievements & Honors</span>
-                            </div>
-                            <ul className="space-y-1.5 pl-1">
-                              {item.achievements.map((ach, i) => (
-                                <li key={i} className="text-xs text-stone-600 flex items-start gap-2">
-                                  <span className="w-1.5 h-1.5 rounded-full bg-[#6D5AE6] mt-1.5 shrink-0" />
-                                  <span>{ach}</span>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-
-                          {/* Key Coursework */}
-                          <div>
-                            <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1A1A1A] mb-2">
-                              <BookCheck className="w-3.5 h-3.5 text-[#6D5AE6]" />
-                              <span>Key Coursework Focus</span>
-                            </div>
-                            <div className="flex flex-wrap gap-1.5">
-                              {item.keyCourses.map((course, idx) => (
-                                <span
-                                  key={idx}
-                                  className="text-[10px] px-2.5 py-0.5 rounded-full bg-[#F2EFFF] text-stone-700 border border-black/10"
-                                >
-                                  {course}
-                                </span>
-                              ))}
-                            </div>
-                          </div>
-                        </div>
-                      )}
-                    </motion.div>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
+        <h2 className="text-4xl sm:text-5xl md:text-6xl font-serif text-[#F7F2FC]">
+          MY <span className="italic text-[#B568E8]">EDUCATION</span>
+        </h2>
       </div>
-    </section>
-  );
-};
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        {EDUCATION_DATA.map((item, index) => (
+          <motion.article
+            key={item.id}
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.45, delay: index * 0.1 }}
+            className="rounded-2xl border border-white/10 bg-[#17111F]/90 p-6 sm:p-8"
+          >
+            <div className="flex items-start justify-between gap-4 mb-6">
+              <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#241831] text-[#B568E8]">
+                <GraduationCap className="w-6 h-6" />
+              </span>
+              <span className="rounded-full border border-white/10 bg-[#241831] px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#D5C9E0]">
+                {item.period}
+              </span>
+            </div>
+            <p className="text-sm text-[#B568E8] font-semibold mb-2">{item.field}</p>
+            <h3 className="text-2xl font-serif text-[#F7F2FC] mb-2">{item.degree}</h3>
+            <p className="text-sm text-[#D5C9E0] mb-4">{item.institution}</p>
+            <p className="text-sm text-[#C4B7D1] leading-relaxed mb-5">{item.description}</p>
+            <div className="flex items-center gap-2 border-t border-white/10 pt-4 text-xs text-[#A897B8]">
+              <MapPin className="w-3.5 h-3.5" /> {item.location}
+            </div>
+          </motion.article>
+        ))}
+      </div>
+    </div>
+  </section>
+);
